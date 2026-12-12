@@ -68,6 +68,14 @@ ln -s ~/.minimax-skills/skills/* ~/.config/opencode/skills/
 
 Restart OpenCode to discover the skills. See [`.opencode/INSTALL.md`](.opencode/INSTALL.md) for details.
 
+### Google Antigravity
+
+```bash
+agy plugin install https://github.com/MiniMax-AI/skills
+```
+
+Applies to your local Antigravity environment (not Remote Agents). See [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md) for manual clone, `skills.json` selective install, and known limitations.
+
 ### VS Code
 
 This repository does not currently ship a standalone VS Code extension.
