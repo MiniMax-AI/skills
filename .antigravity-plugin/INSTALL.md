@@ -23,6 +23,16 @@ agy plugin list --json
 
 Confirm that `minimax-skills` appears with `"source": "antigravity"` and the expected skills listed.
 
+### Invoking Skills
+
+In Antigravity CLI, invoke plugin skills with the plugin namespace prefix:
+
+```text
+/minimax-skills:minimax-pdf
+```
+
+Antigravity can also activate skills automatically based on your prompt.
+
 ### Manual Placement Alternative
 
 If you prefer managing the plugin via Git instead of `agy plugin install`, clone directly into an Antigravity plugin discovery directory:
@@ -35,6 +45,8 @@ If you prefer managing the plugin via Git instead of `agy plugin install`, clone
   ```bash
   git clone https://github.com/MiniMax-AI/skills.git .agents/plugins/minimax-skills
   ```
+
+Note: `agy plugin list` only lists global plugins under `~/.gemini/config/plugins/` (manual global clones appear without a `source` field); workspace plugins under `.agents/plugins/` are discovered automatically at session runtime.
 
 ### Updating
 
@@ -80,7 +92,11 @@ Use this method if you want to track updates with Git and exclude specific skill
    - Relative paths in `~/.gemini/config/skills.json` resolve from `~/.gemini/config/`.
    - If you clone elsewhere, use an absolute path — `~` is **not** expanded in `skills.json` (for example on Windows, use an escaped absolute path such as `"C:\\Users\\YOUR_USERNAME\\minimax-skills\\skills"`).
 
-3. **Updating:**
+3. **Invoking and updating:**
+
+   Skills loaded via `skills.json` are un-namespaced and invoked directly as `/<skill-name>` (for example, `/minimax-pdf`).
+
+   To update:
 
    ```bash
    cd ~/.gemini/config/minimax-skills && git pull
