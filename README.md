@@ -74,7 +74,7 @@ Restart OpenCode to discover the skills. See [`.opencode/INSTALL.md`](.opencode/
 agy plugin install https://github.com/MiniMax-AI/skills
 ```
 
-Applies to your local Antigravity environment (not Remote Agents). See [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md) for manual clone, `skills.json` selective install, and known limitations.
+In the Antigravity CLI, invoke skills as `/minimax-skills:<skill-name>` (or type `/` to pick from the menu). Installs are local to your machine (not available to Remote Agents). See [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md) for Windows and manual setup, `skills.json` selective install, and known limitations.
 
 ### VS Code
 

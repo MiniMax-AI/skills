@@ -74,7 +74,7 @@ ln -s ~/.minimax-skills/skills/* ~/.config/opencode/skills/
 agy plugin install https://github.com/MiniMax-AI/skills
 ```
 
-本地安装仅作用于本机 Antigravity 环境（不会同步至 Remote Agents）。手动克隆、`skills.json` 按需过滤及已知限制详见 [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md)（英文）。
+在 Antigravity CLI 中可通过 `/minimax-skills:<skill-name>` 调用技能（或输入 `/` 从菜单选择）。本地安装仅作用于本机 Antigravity 环境（不会同步至 Remote Agents）。Windows 与手动克隆、`skills.json` 按需过滤及已知限制详见 [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md)（英文）。
 
 ### VS Code
 
