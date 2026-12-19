@@ -207,8 +207,9 @@ Playlist Plan: Late Night Chill (5 songs)
    Soft synth pads, gentle arpeggios, dreamy atmosphere
 ```
 
-After showing the plan, proceed directly to generation — no confirmation needed.
-The user has already chosen the theme; the plan is shown for transparency, not approval.
+After showing the plan, pause and ask the user to confirm it before starting generation.
+The plan is a review checkpoint, not just a transparency preview: do not call
+`mmx music generate` until the user explicitly approves the plan or asks to adjust it.
 
 ---
 
