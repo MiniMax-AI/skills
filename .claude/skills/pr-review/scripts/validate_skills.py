@@ -3,7 +3,7 @@
 
 Zero external dependencies — uses only Python standard library.
 Exit code 0: all checks passed (warnings are OK).
-Exit code 1: at least one ERROR found.
+Exit code 1: at least one ERROR found, or no skills were found.
 
 Usage:
     python validate_skills.py                    # scan default path (skills/)
@@ -167,11 +167,14 @@ def main():
     args = parser.parse_args()
 
     scan_path = os.path.abspath(args.path)
+    if not os.path.isdir(scan_path):
+        print(f"Error: path does not exist or is not a directory: {args.path}")
+        sys.exit(1)
 
     skill_dirs = find_skill_dirs(scan_path)
     if not skill_dirs:
         print("No skill directories found.")
-        sys.exit(0)
+        sys.exit(1)
 
     print(f"\nValidating {len(skill_dirs)} skill(s)...\n")
 
