@@ -31,6 +31,12 @@ The widget patterns, state management (Riverpod/Bloc), GoRouter navigation, perf
 
 MiniMax restructured the workflow-based guide into a reference-based format and expanded the reference system with additional topics.
 
+## BLACKICE Skills Library
+
+The 156 community reasoning, verification, research, engineering, and first-principles (`fp-*`) skills are contributed from:
+
+- **[BLACKICE](https://github.com/MoonlightClarity/BLACKICE)** by [MoonlightClarity](https://github.com/MoonlightClarity) — Open-source desktop agent harness and modular agent skills library. [Apache 2.0 License](./LICENSES/Apache-2.0.txt).
+
 ---
 
 If you believe your work has been included in this repository without proper attribution, please [open an issue](https://github.com/MiniMax-AI/skills/issues) and we will address it promptly.
